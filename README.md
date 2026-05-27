@@ -1,2 +1,4 @@
-# big-bad-brad
-Plan to utilize task features to plan development
+# BIG-BAD-BRAD
+
+Planning plawtform for me and Pablo's game dev experience
+**See planning tab**
